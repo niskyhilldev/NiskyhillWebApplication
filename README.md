@@ -4,6 +4,7 @@ Codebase for the Lehigh 2025 Capstone team for Bethlehem Area Moravians - Nisky 
 ## Remarks
 This README is a Summary of the Notes/Errata Sheet which can be requested from the sponsor (Erik Sink) which is most likely how you got the link to this repository !!!. That document contains the username and password for the team GitHub account, you will need to sign in and add yourself (Personal GitHub Accounts) as collaborators. 
 
+This repository is public and can be viewed and cloned by anyone. Direct contributions require appropriate GitHub permissions. Current repository ownership and administrative access have not been verified.
 
 ## About this Repository 
 Each Brach (and somtimes folders within) contains a readme document pertiaining to all the information needed for development. Below is a guide to the branch strucutre in this repository: 
