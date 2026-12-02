@@ -2,7 +2,7 @@
 
 ## Branch Description:
 
-This branch will be utilized for all front-end developments in React going forward. Currently a recreation of admin webpage is housed here utilizing the React framework with Material-UI components
+This branch was utilized for all front-end developments in React by the 2026 Capstone team. Currently a recreation of admin webpage is housed here utilizing the React framework with Material-UI components. The branch is now merged into Web for consistency.  
 
 ### Development instructions:
 After Pulling React branch Run the following:  
