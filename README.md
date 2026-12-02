@@ -12,7 +12,9 @@ Each Brach (and somtimes folders within) contains a readme document pertiaining 
 1. Main 
     * Unused 
     * Only contains this readme file
-2. Server
+2. Backend-2026
+    * Currently used Server implementation worked on by Capstone 2026 team.
+        * Updates were made to allow for document generation and use with React front-end.
     * Holds the Server files (Server Folder)
         * Has a bash script to pull Web files and put them in the correct spot for testing
     * Holds the SQL scripts and Java files (Database folder) used to:
@@ -21,6 +23,9 @@ Each Brach (and somtimes folders within) contains a readme document pertiaining 
         * enter the Real data from the CSV files
         * Enter map coordinates for the map 
         * Also has the Database Schema and ERD
+2. Server
+    * Original Server utilized by Capstone 2025 team, originally kept for legacy during development in 2026 in case of rollback.
+    * Now defunct, all changes should be made to Backend-2026 to maintain compatibility with current front-end
 3. Map 
     * Where the interactive map was developed 
     * No Longer in use as this branch was merged to the Web branch 
