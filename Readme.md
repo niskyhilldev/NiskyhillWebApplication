@@ -10,7 +10,7 @@ This branch is connected to a Heroku Deployment pipeline.  This is were the prod
 * run `bash pullWebFiles.bash` to get the latest web files from the Web branch and put them in the correct file structure. This also builds the React admin app (`admin/` in the Web branch) and copies only the build output into `src/main/resources/public/admin`. Old files in `public/` (including the old HTML admin and login pages) are removed. (May take a while, 5ish minutes due to node modules, so be patient)
 
 * run `mvn clean` 
-* run `mvn package`   
+* run `mvn package` (may need to remove Formservicetest.java if errors are present due to missing test file)  
 * add, commit and push (may take a while and may have warnings...has a lot of media files)
 * navigate to the heroku dashboard to the deployments section 
 * connect the github and select this branch      

@@ -56,10 +56,10 @@ public class Server {
                 staticFiles.location = Location.CLASSPATH;
             });
 
-            /* React admin app (built by pullWebFiles.bash into public/admin).
-               Any unmatched GET under /admin (e.g. /admin/login, /admin/lots/5/certificate)
-               returns the app's index.html so client-side routing can handle it. */
-            config.spaRoot.addFile("/admin", "/public/admin/index.html", Location.CLASSPATH);
+            // /* React admin app (built by pullWebFiles.bash into public/admin).
+            //    Any unmatched GET under /admin (e.g. /admin/login, /admin/lots/5/certificate)
+            //    returns the app's index.html so client-side routing can handle it. */
+            // config.spaRoot.addFile("/admin", "/public/admin/index.html", Location.CLASSPATH);
         });
 
 
