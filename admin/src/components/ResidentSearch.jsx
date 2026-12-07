@@ -482,7 +482,7 @@ import { openSavedForm } from "../api/formApi";
                           </Tooltip>
 
                           <DeleteButton
-                            rid={row.rid}
+                            id={row.rid}
                             type='resident'
                             //onDelete removes the requested resident from the rendered results
                             onDelete={(rid) => {
@@ -825,7 +825,7 @@ import { openSavedForm } from "../api/formApi";
                           </IconButton>
                         </Tooltip>
                           <DeleteButton
-                            rid={row.rid}
+                            id={row.rid}
                             type='resident'
                             //onDelete removes the requested resident from the rendered results
                             onDelete={(rid) => {
